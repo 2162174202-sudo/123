@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+recordings/
+offline_optimized/
+motion_measurements/
+motion_robot.json
+*.log
+models/mediapipe/
+models/agilex_piper/assets/
